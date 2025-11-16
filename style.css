@@ -1,0 +1,122 @@
+body{
+    background: url("stars.webp");
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 30px;
+    
+}
+
+.nino{
+    width: 250px;
+    border: 1px solid pink;
+    padding: 15px;
+    background-color: pink;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.picture{
+    width: 400px;
+    background-color: blueviolet;
+    text-align: center;
+    border-radius: 10px;
+    border: solid lightslategray;
+}
+
+
+.header1{
+    font-size: 30px;
+}
+
+.info{
+    width: 400px;
+    background-color: pink;
+    border: solid blueviolet;
+    padding: 10px;
+    justify-content: center;
+    border-radius: 10px;
+}
+
+.connect{
+    width: 400px;
+    background-color: pink;
+    border-radius: 10px;
+    border: solid blueviolet;
+    position: relative;
+}
+
+.connect ul {
+    list-style: none;
+    padding: 40px;
+    text-align: center;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.neonstar{
+
+    display: block;
+}
+
+.conn{
+    position: absolute;
+    color: white;
+    top: 70px;
+    left: 27%;
+    
+}
+
+.inf{
+    text-align: center;
+}
+
+.connect a{
+
+    border: 2px solid lightblue;
+    padding: 8px 15px; 
+    background-color: #CF9FFF;
+    border-radius: 10px;
+    font-size: large;
+    color: black;
+    font-family: monospace;
+    font-weight: bold;
+
+}
+
+.header1{
+
+    font-family: serif;
+    font-size: 30px;
+}
+
+.info{
+
+    font-family: monospace;
+    font-size: 16px;
+}
+
+.info ul li::marker{
+    content: "★ ";
+}
+
+.inf{
+
+    font-size: 25px;
+}
+
+.iset{
+
+    color: red;
+}
+
+.eka{
+
+    color: #50C878;
+}
+
+.latvia{
+
+    color: #9D2235;
+}
